@@ -1,0 +1,31 @@
+{
+  "aspect_labels": [
+    "EDU-PROG",
+    "SUP-SERV",
+    "STAFF",
+    "FACILITIES",
+    "FIN-STU",
+    "STU-QUAL",
+    "CAREER",
+    "EXTRA",
+    "RES-QUAL",
+    "OTHER"
+  ],
+  "sentiment_labels": [
+    "NG",
+    "NT",
+    "PS"
+  ],
+  "tag_map": {
+    "0": "non-aspect",
+    "1": "beginning-of-aspect-term",
+    "2": "inside-aspect-term"
+  },
+  "polarity_map": {
+    "-1": "non-aspect-token",
+    "0": "NG",
+    "1": "NT",
+    "2": "PS"
+  },
+  "round2_policy": "one comment = one dominant aspect = one aspect term/span = one polarity"
+}

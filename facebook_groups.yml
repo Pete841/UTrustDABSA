@@ -1,0 +1,54 @@
+# Facebook base URL + target groups, shared by crawlers/*.py (single source
+# of truth — previously duplicated, with drifting order, across both scripts).
+
+base_url: "https://www.facebook.com/"
+
+groups:
+  - group_id: "371583790221407"
+    group_name: UEH_NhomHocTap
+    group_url: "https://www.facebook.com/groups/371583790221407"
+  - group_id: "sinhvieniuh"
+    group_name: IUH
+    group_url: "https://www.facebook.com/groups/sinhvieniuh"
+  - group_id: "322542643778302"
+    group_name: UEH_Goc_tintuc
+    group_url: "https://www.facebook.com/groups/322542643778302"
+  - group_id: "ueh.confessions"
+    group_name: UIT_Confessions
+    group_url: "https://www.facebook.com/groups/ueh.confessions"
+  - group_id: "1086828375413519"
+    group_name: UEH_Careers
+    group_url: "https://www.facebook.com/groups/1086828375413519"
+  - group_id: "1436827796958429"
+    group_name: CD_SV_SGU
+    group_url: "https://www.facebook.com/groups/1436827796958429"
+  - group_id: "357908808864089"
+    group_name: UEH_Nhom_SV
+    group_url: "https://www.facebook.com/groups/357908808864089"
+  - group_id: "526840654926293"
+    group_name: TDT_Confessions
+    group_url: "https://www.facebook.com/groups/526840654926293"
+  - group_id: "162796470213107"
+    group_name: UEH_K52
+    group_url: "https://www.facebook.com/groups/162796470213107"
+  - group_id: "1841245720125866"
+    group_name: UEH_tuvantuyensinh
+    group_url: "https://www.facebook.com/groups/1841245720125866"
+  - group_id: "uehinternshipandcareer"
+    group_name: UEH_Internship_and_Career
+    group_url: "https://www.facebook.com/groups/uehinternshipandcareer"
+  - group_id: "825203122233600"
+    group_name: UEH_DH
+    group_url: "https://www.facebook.com/groups/825203122233600"
+  - group_id: "congdongsinhvien.kinhteluat"
+    group_name: UEH_congdongsv
+    group_url: "https://www.facebook.com/groups/congdongsinhvien.kinhteluat"
+  - group_id: "chosinhvienueh"
+    group_name: UEH_chosv
+    group_url: "https://www.facebook.com/groups/chosinhvienueh"
+  - group_id: "tailieuhoctapueh"
+    group_name: UEH_tailieuhoctap
+    group_url: "https://www.facebook.com/groups/tailieuhoctapueh"
+  - group_id: "grouphocthacsiueh"
+    group_name: UEH_hocthacsi
+    group_url: "https://www.facebook.com/groups/grouphocthacsiueh"

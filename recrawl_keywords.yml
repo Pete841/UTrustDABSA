@@ -1,0 +1,24 @@
+# Flat keyword list for crawlers/recrawl.py -- each keyword is searched
+# inside every group configured in facebook_groups.yml (Facebook's own
+# group search, not a feed scroll), to reach posts that widespread_search.py's
+# feed-scroll discovery can't scroll back far enough to find.
+#
+# Not tied to any aspect label on purpose -- this is broad recall, not
+# gold-balancing (see old_src/03_balance/aspect_seed_keywords.yml for the
+# aspect-targeted lexicon used for that, separate purpose).
+
+keywords:
+  - "UEH"
+  - "học phí"
+  - "điểm danh"
+  - "ký túc xá"
+  - "thực tập"
+  - "học bổng"
+  - "đăng ký học phần"
+  - "giảng viên"
+  - "cơ sở vật chất"
+  - "thư viện"
+  - "tốt nghiệp"
+  - "khóa luận"
+  - "phòng đào tạo"
+  - "điểm rèn luyện"
