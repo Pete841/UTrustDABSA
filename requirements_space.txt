@@ -1,0 +1,9 @@
+# Dependencies for the Hugging Face Space (src/app.py) -- deliberately
+# separate from requirements.txt: the Space never crawls/preprocesses, so
+# it doesn't need selenium/pandas/datasketch/fasttext/etc.
+gradio
+numpy
+scikit-learn
+torch
+transformers
+captum

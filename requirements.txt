@@ -1,0 +1,29 @@
+# crawlers/ -- Selenium Facebook crawler
+selenium
+undetected-chromedriver
+pyyaml
+
+# preprocessors/ -- cleaners.py, filters.py, deduplicators.py, selectors.py,
+# preparers.py, labelers.py
+pandas
+pyarrow
+datasketch
+fasttext
+requests
+openpyxl
+
+# models/ -- architecture.py, dataset.py, train.py, infer.py
+numpy
+scikit-learn
+torch
+transformers
+captum  # models/explain.py + models/check_explain.py only (Integrated Gradients) --
+        # lazy-imported inside those modules' functions, so train/self-training on
+        # the rented GPU box and predict/evaluate never need this installed.
+        # Verified against torch 2.11.0+cpu / transformers 5.14.1 / Python 3.13.11
+        # (captum 0.9.0, 2026-08-14) -- see models/README.md.
+
+# pipes/ -- backends.py
+psutil        # resolve_backend's --backend auto RAM check
+gradio_client # RemoteBackend -- lightweight (no gradio/torch pulled in) client
+              # for a deployed Hugging Face Space; see ../app.py + hf_deploy_instruction.md
